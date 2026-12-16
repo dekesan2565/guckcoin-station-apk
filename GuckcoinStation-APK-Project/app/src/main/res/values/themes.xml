@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GuckcoinStation" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gc_pink</item>
+        <item name="colorPrimaryDark">@color/gc_black</item>
+        <item name="colorAccent">@color/gc_pink</item>
+        <item name="android:windowBackground">@color/gc_black</item>
+        <item name="android:statusBarColor">@color/gc_black</item>
+        <item name="android:navigationBarColor">@color/gc_black</item>
+    </style>
+</resources>

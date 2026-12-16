@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gc_black">#0A0A0F</color>
+    <color name="gc_surface">#14141F</color>
+    <color name="gc_pink">#FF2E93</color>
+    <color name="gc_pink_dark">#C41B6F</color>
+    <color name="gc_white">#FFFFFF</color>
+</resources>
