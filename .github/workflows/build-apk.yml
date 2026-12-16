@@ -24,11 +24,11 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build Debug APK
+      - name: Extract and Build Debug APK
         run: |
-          PROJECT_DIR=$(dirname "$(find . -maxdepth 3 -name 'settings.gradle' | head -n 1)")
-          echo "Building in: $PROJECT_DIR"
-          cd "$PROJECT_DIR"
+          mkdir -p /tmp/gc_build
+          unzip -o GuckcoinStation-APK-Project.zip -d /tmp/gc_build
+          cd /tmp/gc_build
           gradle assembleDebug --no-daemon
           cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/GuckcoinStation.apk"
 
