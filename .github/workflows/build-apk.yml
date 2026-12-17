@@ -29,6 +29,7 @@ jobs:
           mkdir -p /tmp/gc_build
           unzip -o GuckcoinStation-v4.zip -d /tmp/gc_build
           cd /tmp/gc_build
+          sed -i 's|bg-black\\/|bg-black|g' app/src/main/java/dev/pages/guckcoinstation/MainActivity.java
           gradle assembleDebug --no-daemon
           cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/GuckcoinStation.apk"
 
