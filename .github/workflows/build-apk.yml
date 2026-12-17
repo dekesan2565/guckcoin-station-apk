@@ -27,7 +27,7 @@ jobs:
       - name: Extract and Build Debug APK
         run: |
           mkdir -p /tmp/gc_build
-          unzip -o GuckcoinStation-v4.zip -d /tmp/gc_build
+          unzip -o GuckcoinStation-v4.2.zip -d /tmp/gc_build
           cd /tmp/gc_build
           sed -i 's|bg-black\\/|bg-black|g' app/src/main/java/dev/pages/guckcoinstation/MainActivity.java
           gradle assembleDebug --no-daemon
